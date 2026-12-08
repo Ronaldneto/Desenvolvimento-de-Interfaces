@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ronald Neto | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header>
+    <div class="caixa">
+      <nav aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <button type="button" id="tema">Modo escuro</button>
+      </nav>
+      <h1>Ronald Neto</h1>
+      <p>Estudante de Engenharia de Software no CEUB. Gosto de criar aplicações web.</p>
+    </div>
+  </header>
+
+  <main id="conteudo" class="caixa">
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Sou Ronald José de Castro Tito Neto. Estudo desenvolvimento web e tenho interesse em projetos que ajudam a comunidade.</p>
+      <h3>Habilidades</h3>
+      <ul class="habilidades">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Next.js</li>
+        <li>Tailwind CSS</li>
+      </ul>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <label for="busca">Buscar projeto</label>
+      <input type="search" id="busca" placeholder="Ex.: JavaScript">
+      <p id="contagem" aria-live="polite">Projetos encontrados: 5</p>
+
+      <div class="grade">
+        <article class="cartao">
+          <h3>Calculadora de Média</h3>
+          <p>Calcula a média de três notas, feita em aula.</p>
+          <small>HTML · CSS · JavaScript</small>
+          <p><a href="media/index.html">Abrir Calculadora de Média</a></p>
+        </article>
+        <article class="cartao">
+          <h3>Calculadora</h3>
+          <p>Soma, subtrai, multiplica e divide, feita em aula.</p>
+          <small>HTML · CSS · JavaScript</small>
+          <p><a href="calculadora/index.html">Abrir Calculadora</a></p>
+        </article>
+        <article class="cartao">
+          <h3>TemJogo</h3>
+          <p>Plataforma que conecta organizadores de futebol e futsal a jogadores.</p>
+          <small>Next.js · Prisma · NextAuth · Tailwind CSS</small>
+        </article>
+        <article class="cartao">
+          <h3>Dom Corte Barbearia</h3>
+          <p>Site demonstrativo para uma barbearia fictícia, pensado primeiro para celular.</p>
+          <small>HTML · CSS · JavaScript</small>
+        </article>
+        <article class="cartao">
+          <h3>Sistema de Gestão Escolar</h3>
+          <p>Projeto em grupo de Engenharia de Software: requisitos, casos de uso, arquitetura e testes.</p>
+          <small>UML · Documentação</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <ul>
+        <li><a href="mailto:ronaldnetoctt@gmail.com">ronaldnetoctt@gmail.com</a></li>
+        <li><a href="https://wa.me/5561986288388">WhatsApp: (61) 98628-8388</a></li>
+        <li><a href="https://github.com/Ronaldneto">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ronald-neto-b354963b3/">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><p class="caixa">Ronald Neto · Projeto Final · Desenvolvimento de Interfaces</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
