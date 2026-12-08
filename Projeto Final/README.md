@@ -41,5 +41,3 @@ Wireframe de baixa fidelidade, em versão computador e celular, com a ordem do c
 
 **Site:** https://ronaldneto.github.io/Desenvolvimento-de-Interfaces/Projeto%20Final/
 
-## Uso de IA
-Projeto desenvolvido com apoio do Claude (IA), a partir do modelo da disciplina.
