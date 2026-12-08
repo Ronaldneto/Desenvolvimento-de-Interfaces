@@ -39,5 +39,7 @@ Wireframe de baixa fidelidade, em versão computador e celular, com a ordem do c
 ## Responsividade
 1 coluna até 767 px, 2 a partir de 768 px, 3 a partir de 992 px.
 
+**Site:** https://ronaldneto.github.io/Desenvolvimento-de-Interfaces/Projeto%20Final/
+
 ## Uso de IA
 Projeto desenvolvido com apoio do Claude (IA), a partir do modelo da disciplina.
