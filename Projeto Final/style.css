@@ -1,6 +1,4 @@
-/* Cores em variáveis: o modo escuro só troca os valores */
 :root { --fundo: #f5f7fa; --texto: #14213d; --cartao: #ffffff; --destaque: #1d4ed8; }
-body.escuro { --fundo: #0f172a; --texto: #e2e8f0; --cartao: #1e293b; --destaque: #93c5fd; }
 
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; background: var(--fundo); color: var(--texto); }
@@ -23,7 +21,6 @@ input { display: block; width: 100%; }
 .habilidades { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
 .habilidades li { border: 1px solid var(--destaque); border-radius: 20px; padding: 0.2rem 0.8rem; }
 
-/* Responsivo: 1 coluna no celular, 2 no tablet, 3 no computador */
 .grade { display: grid; gap: 1rem; }
 @media (min-width: 768px) { .grade { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 992px) { .grade { grid-template-columns: repeat(3, 1fr); } }
