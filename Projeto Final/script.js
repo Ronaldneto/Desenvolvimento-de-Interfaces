@@ -1,8 +1,6 @@
-
 const busca = document.querySelector('#busca');
 const contagem = document.querySelector('#contagem');
 const cartoes = document.querySelectorAll('.cartao');
-const botaoTema = document.querySelector('#tema');
 
 
 function filtrarProjetos() {
@@ -22,4 +20,3 @@ function filtrarProjetos() {
 
 
 busca.addEventListener('input', filtrarProjetos);
-botaoTema.addEventListener('click', alternarTema);
